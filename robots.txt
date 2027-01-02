@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://optimizelyai.com/sitemap.xml

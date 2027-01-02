@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marketing attribution and budget planning | Optimizely AI</title><meta name="description" content="Explore marketing performance across channels, compare acquisition costs and plan your next campaign budget.">
+<link rel="canonical" href="https://optimizelyai.com/"><link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="_assets/styles.css"><script defer src="_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<aside><strong>New</strong> Explore AI-powered channel attribution. <a href="index.html#explorer">Try it now →</a><button aria-label="Dismiss announcement">×</button></aside>
+<header><div class="wrap bar"><a href="./" class="logo"><img src="./_assets/brand-logo.svg" alt="Optimizely AI"></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav id="nav"><a href="platform.html">Platform</a><a href="index.html#solutions">Solutions</a><a href="index.html#calculator">ROI calculator</a><a href="index.html#pricing">Pricing</a><a href="about.html">About</a><button class="btn" data-demo>Book a demo <span>↗</span></button></nav></div></header>
+<main id="main">
+<section class="hero wrap"><div class="intro">
+<h1>Make every<br>marketing<br><em>dollar count.</em></h1>
+<p>See which channels drive revenue, uncover what’s working, and put your budget to better use with AI.</p>
+<div class="actions"><button class="btn" data-demo>Book a demo <span>↗</span></button><a class="btn outline" href="platform.html">Explore platform <span>→</span></a></div></div>
+<div class="stage" id="explorer">
+<svg class="spark" viewBox="0 0 100 100" aria-hidden="true"><path fill="#abff44" stroke="#08251a" stroke-width="2.5" d="M50 2Q54 46 98 50Q54 54 50 98Q46 54 2 50Q46 46 50 2Z"/></svg>
+<div class="panel">
+<div class="row"><h2>Channel attribution</h2><select aria-label="Reporting period" id="period"><option>Last 30 days</option><option>Last 7 days</option></select></div>
+<div class="tabs" role="group" aria-label="Channel"><button aria-pressed="true">All channels</button><button>Paid search</button><button>Social</button><button>Email</button></div>
+<div class="metrics" aria-label="Select chart metric"><button>ROAS</button><button>CAC</button><button>LTV</button></div>
+<svg id="chart" viewBox="0 0 540 183" role="img"></svg>
+<div class="row legend"><span>Current</span><span>Previous</span><button id="cohort" aria-expanded="false">View cohorts ↗</button></div>
+<div id="breakdown" hidden></div></div>
+<div class="insight"><b>✦</b><div><strong>AI insight</strong><div id="tip" aria-live="polite"></div></div></div>
+</div></section>
+<div class="stack"><div class="wrap"><small>Connect your marketing stack</small><div class="brands">
+<b><svg viewBox="0 0 36 32"><path stroke="#08251a" stroke-linecap="round" stroke-width="10" d="M17 6L6 26M18 6L30 26"/><circle fill="#197050" cx="6" cy="26" r="5"/></svg>Google Ads</b>
+<b><svg viewBox="0 0 42 32"><path fill="none" stroke="#08251a" stroke-width="4" d="M21 15C7 -8 -4 33 9 27C18 24 27 -9 36 13C44 34 31 30 26 22Z"/></svg>Meta</b>
+<b><svg viewBox="0 0 32 36"><path fill="#08251a" d="M4 10L27 6L31 33L1 30Z"/><path d="M9 12Q11 -7 20 9" stroke="#08251a" stroke-width="2" fill="none"/><text x="10" y="26" font-size="17" fill="white">S</text></svg><i>shopify</i></b><b>HubSp✹t</b><b>stripe</b></div></div></div>
+<section class="wrap block pair" id="solutions"><div><small>Marketing intelligence</small><h2>Where did the sale start?</h2>
+<p>A shopper finds you through search, comes back through social, then buys from an email. Each platform claims the order. Bring those touches together and count the revenue once.</p>
+<a class="under" href="platform.html">See how attribution works →</a></div><img class="flow" src="./_assets/flow.svg" alt="Ad, website and order data converge to power reports, recommendations and decisions"></section>
+<section class="dark" id="calculator"><div class="wrap block pair"><div><small>ROI calculator</small><h2>Plan your next month.</h2><p>Estimate the return on your ad spend. This example assumes a 60% gross margin and excludes overhead and platform fees.</p></div>
+<div class="calc"><label for="budget">Monthly ad budget <output id="money"></output></label><input id="budget" type="range" min="1000" max="100000" step="1000" value="25000">
+<label for="multiple">Expected ROAS <output id="ratio"></output></label><input id="multiple" type="range" min="1" max="8" step=".1" value="4">
+<div class="row"><div>Revenue<strong id="revenue"></strong></div><div>Marketing ROI<strong id="roi"></strong></div></div></div></div></section>
+<section class="wrap block" id="pricing"><small>Pricing</small><h2>Pick your plan.</h2>
+<div class="tabs billing"><button aria-pressed="true">Monthly</button><button>Annual · save 20%</button></div>
+<div class="plans"><article><h3>Starter</h3><strong data-price="75"></strong> / month<p class="bill"></p><p>Track three channels for one brand. Compare acquisition costs and export monthly reports.</p><button class="btn" data-demo>Book a demo <span>↗</span></button></article><article><h3>Growth</h3><strong data-price="200"></strong> / month<p class="bill"></p><p>Connect ten channels. Add cohort analysis, budget scenarios and weekly AI recommendations.</p><button class="btn" data-demo>Book a demo <span>↗</span></button></article><article><h3>Scale</h3><strong data-price="500"></strong> / month<p class="bill"></p><p>Manage up to ten brands with separate workspaces, warehouse exports and guided onboarding.</p><button class="btn" data-demo>Book a demo <span>↗</span></button></article></div></section>
+<section class="wrap block" id="faq"><h2>Common questions</h2>
+<details><summary>Where do the explorer numbers come from?</summary><p>The explorer uses illustrative data. Select a channel, time period or metric to compare trends. Open cohorts to see first-time and returning buyers separately.</p></details><details><summary>How do ROAS, CAC and LTV differ?</summary><p>ROAS measures attributed revenue per dollar of ad spend. CAC measures the cost to acquire a new customer. LTV estimates the revenue a customer generates over their lifetime.</p></details><details><summary>Will AI change my campaigns?</summary><p>Recommendations are suggestions. Your team chooses what to test and makes changes in your ad accounts.</p></details><details><summary>Can I test a budget before booking a demo?</summary><p>Yes. Adjust spend and expected return above. The calculator multiplies revenue by gross margin, subtracts ad spend and divides by ad spend to estimate ROI.</p></details></section></main>
+<footer><div class="wrap"><div class="foot"><div><h2>Make your next<br>move count.</h2><button class="btn" data-demo>Book a demo <span>↗</span></button></div>
+<div><b>Product</b><a href="platform.html">Platform</a><a href="index.html#solutions">Solutions</a><a href="index.html#calculator">ROI calculator</a><a href="index.html#pricing">Pricing</a></div><div><b>Resources</b><a href="index.html#explorer">Attribution explorer</a><a href="platform.html#model">Data model</a><a href="index.html#faq">FAQs</a></div>
+<div><b>Company</b><a href="about.html">About us</a><a href="privacy.html">Privacy</a><button data-demo>Contact us</button></div></div>
+<a href="./"><img src="./_assets/brand-logo.svg" alt="Optimizely AI"></a><small>© 2027 Optimizely AI</small></div></footer>
+<dialog aria-labelledby="modal-title"><button id="close" aria-label="Close dialog">×</button>
+<h2 id="modal-title">Book a demo</h2><p>Tell us what you want to measure. Send the prepared request in your email app.</p>
+<form><label>Full name<input name="person" autocomplete="name" required pattern=".*\S.*" maxlength="80"></label>
+<label>Work email<input type="email" name="email" autocomplete="email" required pattern=".+@.+\..+" maxlength="150"></label>
+<label>Company<input name="company" required pattern=".*\S.*" autocomplete="organization" maxlength="100"></label>
+<label>What can we help with?<select name="topic"><option>Channel attribution</option><option>Budget planning</option><option>Pricing and plans</option><option>General inquiry</option></select></label>
+<button class="btn">Prepare request →</button></form>
+<div id="draft" hidden><p>Request ready. If your email app didn’t open, copy the message below and send it to hello@optimizelyai.com.</p><pre></pre><button class="btn">Edit details</button></div></dialog>
+</body></html>
